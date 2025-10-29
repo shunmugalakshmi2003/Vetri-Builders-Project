@@ -1,0 +1,985 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css"> <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <title>Vetri Builders</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+ 
+        header{
+            position: sticky;
+            background-color: #040837;
+            padding: 10px;
+            
+           
+        }
+ 
+        nav{
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            
+           
+        }
+ 
+       .nav-links a{
+        color: white;
+        text-decoration: none;
+       }
+ 
+ 
+       .nav-links{
+        list-style: none;
+        display: flex;
+        gap: 30px;
+        font-size: 18px;
+       }
+ 
+       a{
+        color: white;
+        text-decoration: none;
+       }
+ 
+       .btn{
+        background-color: orange;
+        /* color: black; */
+        padding: 10px;
+        border-radius: 5px;
+       }
+ 
+       .banner{
+        /* background: url(images/banner.png); */
+        background: url(images/banner.png) center; /* UPDATED */
+        background-size: cover; /* NEW */
+        height: 90vh;
+        display: flex;
+        justify-content: center;
+        /* justify-content: center; */
+        align-items: center;
+        text-align: center;
+       }
+       
+       h1,p{
+        color: white;
+       }
+ 
+       /* .btnn{
+        background-color: orange;
+        padding:10px;
+       
+       } */
+ 
+ 
+       .btnn {
+            background-color: orange;
+            padding: 10px 20px;
+            border-radius: 5px; /* NEW */
+            color: black;
+            transition: 0.3s; /* NEW */
+        }
+ 
+        .btnn:hover {
+            background-color: #ffb84d; /* NEW */
+        }
+       .logoimg{
+        /* width: 50px; */
+        width: 70px;
+       }
+       /* .circlesection{
+        background-image: url(images/back.png);
+        height: 70vh;
+       
+       } */
+ 
+       .circlesection {
+            background-image: url(Images/back2.png);
+            background-size: cover;
+            background-position: center;
+            height: 70vh;
+            padding-top: 120px;
+            text-align: center;
+        }
+ 
+ 
+       .circle{
+        width: 100%;
+       }
+       .head{
+        color: black;
+       }
+       .box1{
+        width: 200px;
+        height: 200px;
+        background-color: #040837;
+        border-radius: 50%;
+        text-align: center;
+        display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            /* transition: 0.3s;  */
+       
+       }
+       .circlecontainer{
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px;
+        padding-top: 50px;
+       }
+ 
+ 
+       /* .circlecontainer{
+        display: grid;
+        grid-template-columns: repeat(5,1fr);
+        gap:0px;
+       
+       } */
+.box1:hover{
+    background-color: yellow;
+    /* color: black; */
+ 
+}
+ 
+ p:hover{
+    color: black;
+}
+
+.whychooseussection{
+    padding-top: 50px;
+    text-align: center;
+    font-size: 18px;
+}
+.whyus{
+    color: black;
+    text-align: center;
+    padding-top: 15px;
+    line-height: 1.5;
+    font-size: 18px;
+    padding-bottom: 50px;
+}
+
+.features-section {
+    background-color: #f6f6bf; 
+    padding: 60px 5%; 
+    display: flex; 
+    align-items: center;
+    max-width: 1700px; 
+    margin: 0 auto;
+}
+
+.features-content {
+    flex: 3.5; 
+    display: flex; 
+    gap: 1px; 
+}
+
+.house-image-container {
+    flex: 1; 
+    display: flex;
+    justify-content: flex-end; 
+}
+.house-image {
+    max-width: 80%;
+    height: auto;
+    filter: drop-shadow(0 0 10px rgba(0, 0, 0, 0.1));
+}
+
+.features-column {
+    display: flex;
+    flex-direction: column; 
+    gap: 10px; 
+    width: 50%; 
+}
+
+.feature-item {
+    display: flex; 
+    align-items: flex-start; 
+    gap: 10px;
+}
+
+.icon-container {
+    width: 100px; 
+    height: 100px;
+    border-radius: 50%; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0; 
+    
+    padding: 15px;
+}
+
+.icon-container img {
+    width: 100%; 
+    height: 100%;
+    object-fit: cover; 
+    border-radius: 50%;
+}
+
+.text-content h3 {
+    font-size: 22px;
+    font-weight: bold;
+    color: #333; 
+    margin-top: 0;
+    margin-bottom: 5px;
+}
+
+.text-content p {
+    
+    font-size: 14px;
+    color: #666; 
+    line-height: 1.5;
+    margin: 5px 0px 0px;
+}
+
+@media (max-width: 1024px) {
+    .features-section {
+        flex-direction: column; 
+        padding: 40px 5%;
+    }
+
+    .features-content {
+        gap: 30px;
+        margin-bottom: 40px;
+    }
+
+    .features-column {
+        gap: 20px;
+    }
+
+    .house-image-container {
+        justify-content: center; 
+        width: 100%;
+    }
+    
+    .house-image {
+        max-width: 80%;
+    }
+}
+
+@media (max-width: 768px) {
+    .features-content {
+        flex-direction: column; 
+        gap: 40px;
+    }
+    
+    .features-column {
+        width: 100%; 
+    }
+
+    .house-image {
+        max-width: 90%; 
+    }
+}
+
+.Serviceweprovide{
+    padding-top: 50px;
+    text-align: center;
+    font-size: 18px;
+    
+}
+
+.second{
+    color: black;
+    text-align: center;
+    padding-top: 15px;
+    line-height: 1.5;
+    font-size: 18px;
+    padding-bottom: 50px;
+
+}
+.photo-gallery {
+    columns: 2 350px; 
+    column-gap: 20px; 
+    padding: 20px;
+    max-width: 1200px; 
+    margin: 0 auto; 
+}
+
+.photo-item {
+    break-inside: avoid;
+    width: 100%;
+    margin-bottom: 20px;
+    position: relative;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.photo-item img {
+    width: 100%;
+    height: 400px; 
+    display: block;
+}
+
+.caption {
+    position: absolute;
+    bottom: 15px;
+    left: 15px;
+    background-color: #000080;
+    color: white;
+    font-weight: bold;
+    font-size: 14px;
+    padding: 8px 15px;
+    border-radius: 4px;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    z-index: 10;
+}
+
+.photo-item:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2); 
+}
+
+@media (max-width: 768px) {
+    .photo-gallery {
+        columns: 1;
+    }
+}
+.buttn{
+    background-color: #FFCC00;
+            padding: 8px 16px;
+            border-radius: 5px; 
+            color: black;
+            border: none;
+            font-size: 18px;
+            cursor: pointer;
+}
+.reviews-section {
+    background-color: #f6f6bf; 
+    padding: 60px 20px;
+    text-align: center;
+    color: #333;
+    padding-top: 10px;
+}
+
+.reviews-header h2 {
+    font-size: 2.5em;
+    margin-bottom: 50px;
+    color:black; 
+}
+
+.reviews-header .highlight {
+    color: #333; 
+    font-weight: bold;
+}
+
+.reviews-container {
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: center; 
+    gap: 50px; 
+    max-width: 1200px; 
+    margin: 0 auto; 
+    
+}
+
+.review-card {
+    position: relative;
+    width: 300px; 
+    min-height: 400px; 
+    border-radius: 15px; 
+    overflow: hidden; 
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1); 
+    background-color: #fff; 
+    flex-shrink: 0; 
+    margin-bottom: 20px; 
+    
+}
+
+.review-background-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    top: 0;
+    left: 0;
+    z-index: 1; 
+}
+
+.review-content-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 80%;
+    height: auto; 
+    background-color: #ffffff; 
+    box-sizing: border-box; 
+    z-index: 2; 
+    
+    box-shadow: 0 -5px 15px rgba(0, 0, 0, 0.05); 
+    margin: -250px 30px 20px;
+    padding-bottom: 20px;
+    line-height: 0.1;
+    border-radius: 20px;
+}
+
+.client-avatar-container {
+    position: absolute; 
+    top: -35px; 
+    left: 50%;
+    transform: translateX(-50%);
+    width: 70px;
+    height: 70px;
+    background-color: #ffffff; 
+    border-radius: 50%; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15); 
+    z-index: 3; 
+}
+
+.client-avatar {
+    width: 60px; 
+    height: 60px;
+    border-radius: 50%; 
+    object-fit: cover;
+    display: block;
+}
+
+.review-content-overlay h3 {
+    margin-top: 45px; 
+    margin-bottom: 10px;
+    font-size: 1.3em;
+    color: black;
+}
+
+.review-content-overlay p {
+    font-size: 0.95em;
+    line-height: 1;
+    color: black;
+    margin-bottom: 15px;
+}
+
+.stars {
+    font-size: 1.2em;
+    letter-spacing: 2px; 
+}
+
+.star {
+    margin: 0 1px;
+}
+
+@media (max-width: 960px) {
+    .reviews-container {
+        gap: 20px;
+    }
+    .review-card {
+        width: 280px; 
+    }
+}
+
+@media (max-width: 680px) {
+    .reviews-header h1 {
+        font-size: 2em;
+        margin-bottom: 40px;
+    }
+    .review-card {
+        width: 90%; 
+        max-width: 350px; 
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .reviews-section {
+        padding: 40px 15px;
+    }
+}
+        :root {
+    --primary-bg-color: #0d0d2b;
+    --text-light: #ffffff;      
+    --heading-gold: #ffc107;   
+    --icon-bg-red: #ff0000;     
+    --icon-bg-blue: #1877f2;    
+    --icon-bg-insta: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%); /* Instagram gradient approximation */
+    --padding-spacing: 20px;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #f4f4f4; 
+}
+
+
+.footer {
+    background-color: var(--primary-bg-color);
+    color: var(--text-light);
+    padding: 60px var(--padding-spacing); 
+    padding-top: 50px;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-around;
+    gap: 0px; 
+    flex-wrap: wrap; 
+}
+
+.footer-section {
+    padding: 0 ; 
+}
+
+
+.footer-heading {
+    color: var(--heading-gold);
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.footer-links, .footer-contact-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links a, .footer-contact-list a, .footer-contact-list span {
+    color: var(--text-light);
+    text-decoration: none;
+    display: block;
+    margin-bottom: 10px;
+    font-size: 18px;
+    transition: color 0.3s;
+}
+
+.footer-links a:hover {
+    color: var(--heading-gold);
+}
+
+
+.footer-about {
+    flex: 1; 
+    min-width: 300px;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    padding-top: -30px;
+}
+
+.footer-logo {
+    width: 90px; 
+    height: auto;
+    margin-right: 10px;
+}
+
+.logo-text {
+    display: none; 
+}
+
+.footer-description {
+    line-height: 1.6;
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+
+.social-icons {
+    display: flex;
+    gap: 20px;
+}
+
+.social-icon {
+    width: 35px;
+    height: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    color: var(--text-light);
+    font-size: 18px;
+    text-decoration: none;
+}
+
+.instagram {
+    background: var(--icon-bg-insta);
+}
+
+.youtube {
+    background-color: var(--icon-bg-red);
+}
+
+.facebook {
+    background-color: var(--icon-bg-blue);
+}
+
+
+.footer-categories, .footer-contact {
+    flex: 1; 
+    min-width: 200px;
+}
+
+
+.footer-contact-list li {
+    display: flex;
+    align-items: flex-start; 
+    margin-bottom: 15px;
+}
+
+.contact-icon {
+    color: var(--heading-gold);
+    margin-right: 10px;
+    font-size: 1.1em;
+    margin-top: 3px; 
+}
+
+.footer-contact-list span, .footer-contact-list a {
+    line-height: 1.4;
+    margin-bottom: 0; 
+}
+
+
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column; 
+        gap: 30px;
+    }
+    
+    .footer-section {
+        min-width: 100%;
+        text-align: center; 
+    }
+
+    .footer-about {
+        align-items: center;
+    }
+
+    .logo-area {
+        justify-content: center;
+    }
+    
+    .social-icons {
+        justify-content: center; 
+    }
+
+    .footer-contact-list li {
+        justify-content: center;
+    }
+}
+
+
+ 
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+<img src="Images/Vetri Builders Logo.png" class="logoimg">
+ 
+ 
+            <ul class="nav-links">
+                <li><a href="#">About</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Plan & Pricing</a></li>
+                <li><a href="#">Projects</a></li>
+                <li><a href="#"class="btn">Enquiry</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!-- <img src="images/banner.png"> -->
+ 
+ 
+ 
+    <section class="banner">
+ 
+        <div class="bannercontent">
+            <h1>Your dream space, built to <br>perfection.</h1>
+            <br>
+            <p>Ready to bring your project to life? Let's create<br> something extraordinary together.</p>
+        <br><br>
+        <a href="#" class="btnn">Book Now</a>
+        </div>
+ 
+    </section>
+ 
+    <section class="circlesection">
+        <!-- <img src="images/back.png" class="circle"> -->
+        <h1 class="head"><span style="color: #ffb84d;">Vetri</span> Builders</h1>
+<div class="circlecontainer">
+ 
+<div class="box1">
+    <img src="Images/calender.png">
+    <p>Calendered Date</p>
+</div>
+<div class="box1">
+    <!-- <h2>Calendered Date</h2> -->
+    <img src="Images/quality.png">
+    <p>Quality Guaranteed</p>
+</div>
+<div class="box1">
+    <!-- <h2>Calendered Date</h2> -->
+    <img src="Images/lowcost.png">
+    <p>Low Cost</p>
+</div>
+<div class="box1">
+    <!-- <h2>Calendered Date</h2> -->
+    <img src="Images/toprated.png">
+    <p>Top Rated</p>
+</div>
+<div class="box1">
+    <!-- <h2>Calendered Date</h2> -->
+    <img src="Images/budeget.png">
+    <p>Budget Friendly</p>
+</div>
+ 
+</div>
+ 
+    </section>
+
+<section class="whychooseussection">
+    <h1 class="head">Why <span style="color: #ffb84d;">Choose</span> Us</h1>
+    <p class="whyus">  At Vetri Builders, we deliver top-quality construction with precision, reliability, and excellence. Our expert team<br>
+        ensures on-time project completion, using premium materials and innovative techniques. With a commitment to safety and<br>
+         customer satisfaction, we bring your vision to life with professionalism and integrity. Choose us for a hassle-free building<br>
+        experience!</p>
+</section>
+
+    <section class="features-section">
+    <div class="features-content">
+
+        <div class="features-column">
+
+            <div class="feature-item">
+                <div class="icon-container">
+                    <img src="Images/ET.png" alt="Experienced Team Icon">
+                </div>
+                <div class="text-content">
+                    <h3>Experienced Team</h3>
+                    <p>Our experienced team combines expertise, innovation, and dedication to deliver exceptional construction results tailored to your vision.</p>
+                </div>
+            </div>
+
+            <div class="feature-item">
+                <div class="icon-container">
+                    <img src="Images/CD.png" alt="Customizable Designs Icon">
+                </div>
+                <div class="text-content">
+                    <h3>Customizable Designs</h3>
+                    <p>Experience the freedom of customizable designs tailored to match your unique vision and lifestyle.</p>
+                </div>
+            </div>
+
+            <div class="feature-item">
+                <div class="icon-container">
+                    <img src="Images/TC.png" alt="Timely Completion Icon">
+                </div>
+                <div class="text-content">
+                    <h3>Timely Completion</h3>
+                    <p>We are committed to delivering every project on time, ensuring efficient execution without compromising on quality.</p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="features-column">
+
+            <div class="feature-item">
+                <div class="icon-container">
+                    <img src="Images/QC.png" alt="Quality Construction Icon">
+                </div>
+                <div class="text-content">
+                    <h3>Quality Construction</h3>
+                    <p>Delivering excellence through superior craftsmanship, durable materials, and meticulous attention to detail in every project.</p>
+                </div>
+            </div>
+
+            <div class="feature-item">
+                <div class="icon-container">
+                    <img src="Images/TP.png" alt="Transparent Process Icon">
+                </div>
+                <div class="text-content">
+                    <h3>Transparent Process</h3>
+                    <p>Our transparent process ensures clear communication, no hidden costs, and full visibility at every stage, so you can trust us to deliver exactly what we promise.</p>
+                </div>
+            </div>
+
+            <div class="feature-item">
+                <div class="icon-container">
+                    <img src="Images/ITE.png" alt="In-house team of experts Icon">
+                </div>
+                <div class="text-content">
+                    <h3>In-house team of experts</h3>
+                    <p>Our in-house team of experts ensures every project is executed with precision, expertise, and dedication.</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="house-image-container">
+        <img src="Images/Home.png" alt="Modern House Design" class="house-image">
+    </div>
+</section>
+ 
+<section class="Serviceweprovide">
+    <h1 style="color: black;"><span style="color: #ffb84d;">Services</span> We Provide</h1>
+    <p class="second">We offer a comprehensive range of construction services, including residential and commercial building, renovation, interior<br>
+          design, and project management. Our skilled team ensures high-quality craftsmanship, timely delivery, and cost-effective<br>
+         solutions. From concept to completion, we turn your ideas into reality with excellence and reliability.</p>
+</section>
+<div class="photo-gallery">
+    <div class="photo-item">
+        <img src="Images/consulting.png" alt="Consulting">
+        <div class="caption">Consulting</div>
+    </div>
+    
+    <div class="photo-item">
+        <img src="Images/plandesign.jpeg" alt="Estimate">
+        <div class="caption">Plan & Design</div>
+    </div>
+    
+    <div class="photo-item">
+        <img src="Images/Flooring.png" alt="Building">
+        <div class="caption">Flooring Work</div>
+    </div>
+    
+    <div class="photo-item">
+        <img src="Images/Estimate.png" alt="Design">
+        <div class="caption">Estimate</div>
+    </div>
+    
+    <div class="photo-item">
+        <img src="Images/construction.png" alt="Planning">
+        <div class="caption">Construction</div>
+    </div>
+    
+    <div class="photo-item">
+        <img src="Images/Painting.png" alt="Finishing">
+        <div class="caption">Painting Work</div>
+    </div>
+
+<br>
+<br>
+<button class="buttn">View More</button>
+</div>
+<br>
+<br>
+<br>
+    <section class="reviews-section">
+    <div class="reviews-header">
+        <h2>Our <span style="color: #f7d048;">Client</span> Reviews</h2>
+    </div>
+
+    <div class="reviews-container">
+        <div class="review-card">
+            <img src="Images/Aaronbc.png" alt="Client's home 1" class="review-background-img">
+            <div class="review-content-overlay">
+                <div class="client-avatar-container">
+                    <img src="Images/Aaron.jpeg" alt="Client Aaron" class="client-avatar">
+                </div>
+                <h3>Aaron</h3>
+                <p>Lorem ipsum dolor sit amet consectetur Netus aliquam quam et quis vel non aenean urna.</p>
+                <div class="stars">
+                    ⭐⭐⭐⭐⭐
+                </div>
+            </div>
+        </div>
+
+        <div class="review-card">
+            <img src="Images/Adelinabg.png" alt="Client's home 2" class="review-background-img">
+            <div class="review-content-overlay">
+                <div class="client-avatar-container">
+                    <img src="Images/Adelina.jpeg" alt="Client Adelina" class="client-avatar">
+                </div>
+                <h3>Adelina</h3>
+                <p>Lorem ipsum dolor sit amet consectetur Netus aliquam quam et quis vel non aenean urna.</p>
+                <div class="stars">
+                    ⭐⭐⭐⭐⭐
+                </div>
+            </div>
+        </div>
+
+        <div class="review-card">
+            <img src="Images/Clientbg.png" alt="Client's home 3" class="review-background-img">
+            <div class="review-content-overlay">
+                <div class="client-avatar-container">
+                    <img src="Images/client.jpeg" alt="Client" class="client-avatar">
+                </div>
+                <h3>Client</h3>
+                <p>Lorem ipsum dolor sit amet consectetur Netus aliquam quam et quis vel non aenean urna.</p>
+                <div class="stars">
+                    ⭐⭐⭐⭐⭐
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section footer-about">
+                <div class="logo-area">
+                    <img src="Images/Vetri Builders Logo.png" alt="vETRI Builders Logo" class="footer-logo">
+                    <p class="logo-text">Vetri Builders</p>
+                </div>
+                <p class="footer-description">
+                    Vetri Builders offering a range of<br>
+                     services from residential and commercial<br> building to interior design and<br> renovation.
+                </p>
+                <div class="social-icons">
+                    <a href="#" class="social-icon instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-icon youtube"><i class="fab fa-youtube"></i></a>
+                    <a href="#" class="social-icon facebook"><i class="fab fa-facebook-f"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-section footer-categories">
+                <h3 class="footer-heading">Categories</h3>
+                <ul class="footer-links">
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Plan&Pricing</a></li>
+                    <li><a href="#">Projects</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section footer-contact">
+                <h3 class="footer-heading">Contact Us</h3>
+                <ul class="footer-contact-list">
+                    <li>
+                        <i class="fas fa-phone-alt contact-icon"></i>
+                        <span>+91 8438164827, 8438781327</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-envelope contact-icon"></i>
+                        <a href="mailto:vetribuilders@gmail.com">vetribuilders@gmail.com</a>
+                    </li>
+                    <li>
+                        <i class="fas fa-globe contact-icon"></i>
+                        <a href="http://www.vetribuilders.com">www.vetribuilders.com</a>
+                    </li>
+                    <li>
+                        <i class="fas fa-map-marker-alt contact-icon"></i>
+                        <span>VB, Shanthi Complex, Surandai.</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+    
+    
+    
+    
+
+</body>
+</html>
+
+
